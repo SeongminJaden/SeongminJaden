@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 ![Anurag's github stats](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SeongminJaden&theme=dracula) 
 ![Top Langs](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SeongminJaden&theme=dracula&exclude=HTML)  ![GitHub stats](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=SeongminJaden&theme=dracula)
 
-🏢 Working at UNIB Korea Inc., TerraNox as the TechLead, I am working as an architect.</br>
+🏢 Working at Ruelle Labs Inc., TerraNox as the TechLead, I am working as an architect.</br>
 🌱 I have experience in robotics and aerospace engineering.</br>
 ⚡ I am developing ROS-based robotics as a hobby.</br>
 📫 You can reach me via e-mail: roboticsmaster@naver.com</br>
