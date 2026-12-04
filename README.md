@@ -1,4 +1,4 @@
-![SeongMin Jaden Lee · Founder of Ruellelabs and Software Architect · Robotics, Aerospace, Simulation and AI](./banner.gif)
+![SeongMin Jaden Lee · Founder of Ruellelabs and Software Architect · Robotics, Aerospace, Simulation and AI](./profile-header.gif)
 
 👋 **Hey, I’m Jaden.** I’m the founder of Ruellelabs and a software architect.
 
